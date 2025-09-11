@@ -1,0 +1,33 @@
+# ARIMA Forecasting Configuration
+
+# Data configuration
+data:
+  ticker: "AAPL"
+  start_date: "2020-01-01"
+  end_date: "2023-12-31"
+  train_split: 0.9
+
+# Model configuration
+model:
+  start_p: 1
+  start_q: 1
+  max_p: 5
+  max_q: 5
+  m: 1
+  d: null  # Let auto_arima determine
+  seasonal: false
+  start_P: 0
+  D: 0
+  test: "adf"
+  trace: true
+
+# Visualization configuration
+visualization:
+  figure_size: [12, 6]
+  save_plots: false
+  plot_format: "png"
+
+# Logging configuration
+logging:
+  level: "INFO"
+  file: "logs/forecasting.log"
